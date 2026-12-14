@@ -30,11 +30,11 @@
     <!-- Keep LTS consumers (.NET 10) on Microsoft.Extensions 10.x;
          only the net11.0 build depends on Microsoft.Extensions 11.x. -->
     <ItemGroup Condition="'$(TargetFramework)' != 'net11.0'">
-        <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.15" />
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
         <PackageReference Include="Microsoft.Extensions.Http" Version="10.0.15" />
     </ItemGroup>
     <ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
-        <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
         <PackageReference Include="Microsoft.Extensions.Http" Version="11.0.0" />
     </ItemGroup>
 </Project>
