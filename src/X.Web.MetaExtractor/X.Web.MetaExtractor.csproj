@@ -24,7 +24,7 @@
 
     <ItemGroup>
         <PackageReference Include="JetBrains.Annotations" Version="2026.2.0" PrivateAssets="All" />
-        <PackageReference Include="HtmlAgilityPack" Version="1.13.1" />
+        <PackageReference Include="HtmlAgilityPack" Version="1.13.2" />
     </ItemGroup>
 
     <!-- Keep LTS consumers (.NET 10) on Microsoft.Extensions 10.x;
